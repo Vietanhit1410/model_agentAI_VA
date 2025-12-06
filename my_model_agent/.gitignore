@@ -17,4 +17,3 @@ __pycache__/
 *.db
 *.sqlite3
 
-setup_tree_folder.py
