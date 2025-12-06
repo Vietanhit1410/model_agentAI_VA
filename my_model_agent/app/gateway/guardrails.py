@@ -1,0 +1,1 @@
+# Kiểm duyệt đầu vào an toàn

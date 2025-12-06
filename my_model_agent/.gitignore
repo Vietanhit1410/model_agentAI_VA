@@ -1,0 +1,20 @@
+# Bỏ qua file môi trường ảo (Cái này nặng cả GB, không up)
+venv/
+.venv/
+env/
+
+# Bỏ qua file cài đặt của PyCharm (QUAN TRỌNG)
+.idea/
+
+# Bỏ qua file chứa Key bí mật (TUYỆT ĐỐI không up)
+.env
+
+# Bỏ qua file rác của Python
+__pycache__/
+*.py[cod]
+
+# Bỏ qua Database local (Dữ liệu test không cần up)
+*.db
+*.sqlite3
+
+setup_tree_folder.py

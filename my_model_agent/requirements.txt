@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+chromadb
+ollama
+openai
+tavily-python
+python-multipart
+pydantic-settings
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
